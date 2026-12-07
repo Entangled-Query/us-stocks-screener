@@ -170,6 +170,7 @@ AGRI,AgriFORCE  Growing Systems Ltd. Common Shares,NASDAQ,1826397.0,True,2021-07
 AGRO,Adecoagro S.A. Common Shares,NYSE,1499505.0,True,2011-01-01
 AGRZ,Agroz Inc. Class A Ordinary Shares,NASDAQ,2009233.0,True,2025-10-01
 AGX,"Argan, Inc. Common Stock",NYSE,100591.0,True,1995-08-01
+AGXI,"Ace Green Holdings, Inc. Common Stock",NASDAQ,1882198.0,True,2022-01-01
 AGYS,"Agilysys, Inc. Common Stock (DE)",NASDAQ,78749.0,True,1985-01-01
 AHCO,AdaptHealth Corp. Common Stock,NASDAQ,1725255.0,True,2018-05-01
 AHG,Akso Health Group ADS,NASDAQ,1702318.0,True,2017-11-01
@@ -1821,6 +1822,7 @@ ELMT,The Elmet Group Co. Common Stock,NASDAQ,2101698.0,True,2026-04-01
 ELOG,Eastern International Ltd. Ordinary Shares,NASDAQ,2013320.0,True,2025-08-01
 ELOX,"Eloxx Pharmaceuticals, Inc. Common Stock",NASDAQ,1035354.0,True,2026-06-01
 ELPW,Elong Power Holding Limited Class A Ordinary Shares,NASDAQ,2015691.0,True,2023-05-01
+ELRY,"Elroy Air, Inc. Common Stock",NASDAQ,2088805.0,True,2026-02-01
 ELS,"Equity Lifestyle Properties, Inc. Common Stock",NYSE,895417.0,True,1993-02-01
 ELSE,"Electro-Sensors, Inc. Common Stock",NASDAQ,351789.0,True,1985-01-01
 ELTK,Eltek Ltd. Ordinary Shares,NASDAQ,1024672.0,True,1997-01-01
@@ -2054,6 +2056,7 @@ FDP,"Fresh Del Monte Produce, Inc. Common Stock",NYSE,1047340.0,True,1997-10-01
 FDS,FactSet Research Systems Inc. Common Stock,NYSE,1013237.0,True,1996-06-01
 FDSB,"Fifth District Bancorp, Inc. Common Stock",NASDAQ,2012726.0,True,2024-08-01
 FDUS,Fidus Investment Corporation Common Stock,NASDAQ,1513363.0,True,2011-06-01
+FDVS,Foodverse Holding Limited Class A Ordinary Shares,NASDAQ,2074123.0,True,2025-10-01
 FDX,FedEx Corporation Common Stock,NYSE,1048911.0,True,1985-01-01
 FDXF,"FedEx Freight Holding Company, Inc. Common Stock",NYSE,2082247.0,True,2026-05-01
 FE,FirstEnergy Corp. Common Stock,NYSE,1031296.0,True,1997-11-01
@@ -3976,6 +3979,7 @@ NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,NYSE,165
 NTCL,NETCLASS TECHNOLOGY INC Class A Ordinary Shares,NASDAQ,1927578.0,True,2024-12-01
 NTCT,"NetScout Systems, Inc. Common Stock",NASDAQ,1078075.0,True,1999-08-01
 NTGR,"NETGEAR, Inc. Common Stock",NASDAQ,1122904.0,True,2003-07-01
+NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,2102713.0,True,2026-12-01
 NTHI,"NeOnc Technologies Holdings, Inc. Common Stock",NASDAQ,1979414.0,True,2025-03-01
 NTIC,Northern Technologies International Corporation Common Stock,NASDAQ,875582.0,True,1992-03-01
 NTIP,"Network-1 Technologies, Inc. Common Stock",AMEX,1065078.0,True,2003-11-01
@@ -4177,6 +4181,7 @@ OPI,Office Properties Income Trust Common Shares of Beneficial Interest,NASDAQ,1
 OPK,"OPKO Health, Inc. Common Stock",NASDAQ,944809.0,True,1995-11-01
 OPLN,"OPENLANE, Inc. Common Stock",NYSE,1395942.0,True,2009-12-01
 OPNW,"OpenWorld, Inc. Common Stock",NASDAQ,1104038.0,True,2000-12-01
+OPRA,Opera Limited Ordinary Shares,NASDAQ,1737450.0,True,2018-07-01
 OPRT,Oportun Financial Corporation Common Stock,NASDAQ,1538716.0,True,2019-09-01
 OPRX,OptimizeRx Corporation Common Stock,NASDAQ,1448431.0,True,2007-11-01
 OPTH,Optimi Health Corp. Common Shares,NASDAQ,2027329.0,True,2026-05-01
@@ -4476,6 +4481,7 @@ POOL,Pool Corporation Common Stock,NASDAQ,945841.0,True,1995-10-01
 POR,Portland General Electric Co Common Stock,NYSE,784977.0,True,2006-03-01
 PORT,Southport Acquisition Corp. II Class A Ordinary Shares,NYSE,2148436.0,True,2026-11-01
 POST,"Post Holdings, Inc. Common Stock",NYSE,1530950.0,True,2012-01-01
+POWB,PowerBank Corporation Common Stock,NASDAQ,2011053.0,True,2024-04-01
 POWI,"Power Integrations, Inc. Common Stock",NASDAQ,833640.0,True,1997-12-01
 POWL,"Powell Industries, Inc. Common Stock",NASDAQ,80420.0,True,1985-01-01
 POWW,Outdoor Holding Company Common Stock,NASDAQ,1015383.0,True,2017-02-01
@@ -4647,6 +4653,7 @@ RAC/WS,Rithm Acquisition Corp.,NYSE,,True,
 RACC,Research Alliance Corporation III Class A Ordinary Shares,NASDAQ,2118032.0,True,2026-05-01
 RACD,Research Alliance Corporation IV Class A Ordinary Shares,NASDAQ,2137777.0,True,2026-07-01
 RACE,Ferrari N.V. Common Shares,NYSE,1648416.0,True,2015-10-01
+RACV,Research Alliance Corporation V Ordinary Shares,NASDAQ,2137779.0,True,2026-12-01
 RAIL,"FreightCar America, Inc. Common Stock",NASDAQ,1320854.0,True,2005-04-01
 RAIN,"Rain Enhancement Technologies Holdco, Inc. Class A Common Stock",NASDAQ,2028293.0,True,2025-01-01
 RAL,Ralliant Corporation Common Stock,NYSE,2041385.0,True,2025-06-01
@@ -5332,6 +5339,7 @@ SUMA,SUMA Acquisition Corporation Class A Ordinary Shares,NASDAQ,2105838.0,True,
 SUNB,"Sunbelt Rentals Holdings, Inc. Common Stock",NYSE,2083785.0,True,2026-03-01
 SUNE,"SUNation Energy, Inc. Common Stock",NASDAQ,22701.0,True,1981-11-01
 SUNS,"Sunrise Realty Trust, Inc. Common Stock",NASDAQ,2012706.0,True,2024-07-01
+SUPA,"Superplanet, Inc. Common Stock",NASDAQ,1621672.0,True,2019-02-01
 SUPN,"Supernus Pharmaceuticals, Inc. Common Stock",NASDAQ,1356576.0,True,2012-05-01
 SUPX,Super X AI Technology Limited Ordinary Shares,NASDAQ,1897087.0,True,2024-04-01
 SURG,"SurgePays, Inc. Common Stock",NASDAQ,1392694.0,True,2018-01-01
